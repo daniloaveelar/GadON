@@ -1,0 +1,6 @@
+[submodule "Front-End"]
+	path = Front-End
+	url = https://github.com/Zenite-Digital/GadON-Front-End.git
+[submodule "GadON-Back-End"]
+	path = GadON-Back-End
+	url = https://github.com/Zenite-Digital/GadON-Back-End.git
